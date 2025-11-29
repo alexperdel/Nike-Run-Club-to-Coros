@@ -55,6 +55,11 @@ class NikeToTCXConverter:
         start_time = datetime.fromtimestamp(activity['start_epoch_ms'] / 1000)
         SubElement(act, 'Id').text = start_time.strftime('%Y-%m-%dT%H:%M:%SZ')
 
+        # Notes - Activity name (COROS reads this field)
+        activity_name = activity.get('tags', {}).get('com.nike.name', '')
+        if activity_name:
+            SubElement(act, 'Notes').text = activity_name
+
         # Lap
         lap = SubElement(act, 'Lap', {'StartTime': start_time.strftime('%Y-%m-%dT%H:%M:%SZ')})
 

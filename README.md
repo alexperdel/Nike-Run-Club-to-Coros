@@ -46,6 +46,8 @@ pip install -r requirements.txt
 8. Click on the request → **Headers** → **Request Headers**
 9. Copy the value of **Authorization** (everything after `Bearer `)
 
+![How to get Nike token](images/get_token_screenshot.png)
+
 ### 3. Configure the Token
 
 Create a `.env` file and paste your token:
