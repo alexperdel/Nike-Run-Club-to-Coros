@@ -1,0 +1,33 @@
+# Entorno virtual
+venv/
+env/
+
+# Variables de entorno (tokens sensibles)
+.env
+
+# Salida de datos
+output/
+nike_activities/
+*.json
+*.tcx
+*.fit
+*.gpx
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
